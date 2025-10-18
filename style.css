@@ -1,0 +1,427 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  background-color: #000;
+  overflow-x: hidden;
+}
+
+main {
+  width: 100%;
+}
+main section.view1 {
+  position: relative;
+  height: 150vh;
+  overflow: hidden;
+  background-image: url("./assets/download.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+}
+main section.view1 .bgsecond {
+  position: absolute;
+  width: 100%;
+  z-index: 1;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  top: 7vw;
+}
+main section.view1 .bgsecond img {
+  top: 9vw;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  opacity: 1;
+}
+main section.view1 header {
+  position: relative;
+  z-index: 2;
+  padding: 1vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main section.view1 header #leftNav img {
+  width: 90%;
+}
+main section.view1 header #centerNav {
+  max-width: 70%;
+  min-width: 20%;
+  display: flex;
+  justify-content: space-around;
+}
+main section.view1 header #centerNav button {
+  background-color: transparent;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  pointer-events: auto;
+}
+main section.view1 header #rightNav {
+  display: flex;
+  min-width: 18%;
+  max-width: 20%;
+  justify-content: space-between;
+}
+main section.view1 header #rightNav button {
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  pointer-events: auto;
+}
+main section.view1 header #rightNav .explore {
+  background-color: white;
+  color: black;
+  padding: 5%;
+  border-radius: 10px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+main section.view1 .hero {
+  position: relative;
+  z-index: 2;
+  margin-top: 15vw;
+  color: white;
+}
+main section.view1 .hero #content {
+  text-align: center;
+  width: 100%;
+  line-height: 4rem;
+}
+main section.view1 .hero #content img {
+  width: 8%;
+  filter: contrast(150%) brightness(120%);
+}
+main section.view1 .hero #content h1 {
+  font-size: 4rem;
+  color: rgba(26, 25, 25, 0.95);
+  font-weight: bold;
+  margin-bottom: 3rem;
+}
+main section.view1 .hero #content p {
+  color: black;
+  font-weight: bold;
+  line-height: 2rem;
+  text-align: center;
+  font-size: 1.5rem;
+  width: 33%;
+  margin: 0 auto;
+}
+main section.view1 .hero #content button {
+  margin: 2vw auto;
+  padding: 1.5vw;
+  border-radius: 20%;
+  background-color: black;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+}
+main section.view2 {
+  width: 100%;
+  background-image: url(./assets/secondview.svg);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+main section.view2 #content {
+  padding-top: 15vw;
+  color: white;
+  text-align: center;
+  width: 65%;
+  margin: 0 auto;
+  line-height: 2;
+}
+main section.view2 #content button {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 1vw;
+  border-radius: 39%;
+}
+main section.view2 #content h1 {
+  font-size: 4rem;
+}
+main section.view2 #content p {
+  line-height: 1.5;
+  font-size: 1.5rem;
+  opacity: 70%;
+  width: 60%;
+  margin: 0 auto;
+}
+main section.view2 .img {
+  width: 60%;
+  margin: 0 auto;
+  background-image: url(./assets/seconf2.svg);
+  background-size: contain;
+  background-position: center;
+}
+main section.view2 .img img {
+  width: 100%;
+}
+main section.view3 {
+  display: flex;
+  color: white;
+  justify-content: space-around;
+}
+main section.view3 .left {
+  width: 51%;
+  padding: 5vw;
+  line-height: 1.5;
+}
+main section.view3 .left h5 {
+  opacity: 80%;
+}
+main section.view3 .left h1 {
+  font-size: 3rem;
+}
+main section.view3 .left p {
+  width: 70%;
+  opacity: 80%;
+}
+main section.view3 .left #leftbottom {
+  margin-top: 5vw;
+  display: flex;
+  flex-wrap: wrap;
+}
+main section.view3 .left #leftbottom .elements {
+  width: 50%;
+  line-height: 1.5;
+}
+main section.view3 .left #leftbottom .elements h1 {
+  font-size: 2rem;
+}
+main section.view3 .left #leftbottom .elements p {
+  font-size: 0.9rem;
+  opacity: 80%;
+}
+main section.view3 .left #bt {
+  margin-top: 3vw;
+  font-size: 1rem;
+  opacity: 80%;
+}
+main section.view3 .right {
+  width: 49%;
+}
+main section.view3 .right img {
+  margin-top: -10vh;
+  width: 100%;
+}
+main section.view4 {
+  position: relative;
+}
+main section.view4 #topRight {
+  position: relative;
+}
+main section.view4 #topRight img {
+  margin-top: -40vw;
+  position: absolute;
+  width: 100%;
+  left: 70%;
+  rotate: 330deg;
+}
+main section.view4 .content {
+  display: flex;
+  color: white;
+  align-items: center;
+}
+main section.view4 .content #left {
+  width: 50%;
+}
+main section.view4 .content #left img {
+  width: 100%;
+}
+main section.view4 .content #right {
+  line-height: 1.5;
+}
+main section.view4 .content #right h5 {
+  opacity: 70%;
+  font-size: 1.5rem;
+}
+main section.view4 .content #right h1 {
+  font-size: 3rem;
+}
+main section.view4 .content #right p {
+  opacity: 80%;
+  width: 80%;
+}
+main section.view4 #bottomleft {
+  position: relative;
+}
+main section.view4 #bottomleft img {
+  position: absolute;
+  left: -52%;
+  margin-top: -30%;
+  rotate: 350deg;
+}
+main section.view5 {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: white;
+}
+main section.view5 .right {
+  width: 50%;
+}
+main section.view5 .right img {
+  width: 90%;
+}
+main section.view5 .left {
+  width: 40%;
+  line-height: 2;
+}
+main section.view5 .left h6 {
+  font-size: 1rem;
+  opacity: 80%;
+}
+main section.view5 .left h1 {
+  font-size: 3rem;
+}
+main section.view6 {
+  width: 100%;
+  margin-top: 7vw;
+  color: white;
+  line-height: 2;
+  padding: 2vw;
+}
+main section.view6 .top h6 {
+  font-size: 1rem;
+  opacity: 80%;
+}
+main section.view6 .top h1 {
+  font-size: 4rem;
+}
+main section.view6 .bottom {
+  width: 100%;
+  padding: 1vw;
+  display: flex;
+  justify-content: space-evenly;
+}
+main section.view6 .bottom .elements {
+  background-color: rgba(25, 24, 24, 0.944);
+  border: 1px solid white;
+  margin: 1vw;
+  padding: 2vw;
+  line-height: 1;
+  border-radius: 3vw;
+}
+main section.view6 .bottom .elements h6 {
+  font-size: 1rem;
+  opacity: 80%;
+  padding-bottom: 2vw;
+}
+main section.view6 .bottom #lastelement {
+  margin: 0;
+  border: none;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+main section.view6 .bottom #lastelement .topelement {
+  padding: 2vw;
+  background-color: rgba(25, 24, 24, 0.944);
+  border: 1px solid white;
+  border-radius: 3vw;
+}
+main section.view6 .bottom #lastelement .topelement h6 {
+  opacity: 80%;
+  font-size: 1rem;
+}
+main section.view6 .bottom #lastelement .topelement h1 {
+  font-size: 2rem;
+}
+main section.view6 .bottom #lastelement .bottomelement {
+  padding: 2vw;
+  background-color: rgba(25, 24, 24, 0.944);
+  border: 1px solid white;
+  border-radius: 2vw;
+}
+main section.view6 .bottom #lastelement .bottomelement h6 {
+  opacity: 80%;
+  font-size: 1rem;
+}
+main section.view6 .bottom #lastelement .bottomelement ul {
+  list-style: none;
+  line-height: 2;
+  font-size: 1rem;
+}
+main section.view7 {
+  text-align: center;
+  color: white;
+  background-image: url(./assets/last.svg);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  line-height: 3;
+  padding: 12vw;
+}
+main section.view7 .container {
+  width: 50%;
+  margin: 0 auto;
+}
+main section.view7 .container img {
+  margin-top: 3vw;
+  width: 20%;
+}
+main section.view7 .container h1 {
+  margin-top: 4vw;
+  font-size: 3rem;
+  line-height: 1;
+  color: black;
+  font-style: bold;
+  font-weight: 1000;
+}
+main section.view7 .container button {
+  margin-top: 3vw;
+  background-color: black;
+  color: white;
+  padding: 1vw;
+  font-size: 1rem;
+  border-radius: 3vw;
+}
+main footer {
+  color: white;
+  text-align: center;
+}
+main footer #top {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+main footer #top #left {
+  width: 50%;
+}
+main footer #top #left #leftTop {
+  text-align: center;
+  line-height: 10vw;
+}
+main footer #top #left #leftTop img {
+  width: 5%;
+  display: inline;
+  filter: grayscale(100%);
+}
+main footer #top #left #leftTop p {
+  display: inline;
+}
+main footer #top #right {
+  width: 70%;
+  display: flex;
+  justify-content: space-around;
+  line-height: 2;
+}
+main footer #top #right #child ul {
+  list-style: none;
+}/*# sourceMappingURL=style.css.map */
